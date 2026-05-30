@@ -13,6 +13,7 @@ An indie hacker is an independent creator who builds projects and makes money in
 - [Jon Yongfook](https://x.com/yongfook)
 - [Danny Postma](https://x.com/dannypostmaa)
 - [Jakob Greenfeld](https://x.com/jakobgreenfeld)
+- [LinkPost](https://linkpost.gg) - AI-powered LinkedIn post writer that predicts virality before publishing using 1M+ posts and 300+ factors.
 
 ## 📚 Blogs
 
